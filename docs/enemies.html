@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enemies - PSI-5 Trading Company</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>PSI-5 TRADING COMPANY</strong><nav><a href="index.html">Game</a><a href="crew.html">Crew</a><a href="enemies.html" class=here>Enemies</a><a href="ship.html">Ship</a><a href="dashboard.html">Dashboard</a><a href="maps.html">Maps</a></nav></header>
+<main><h1>Enemies</h1>
+<p class="note">Nine ship types can spawn. Class names change per course (type 1 is a Zeltoad on Renlozen but a Xantog on Kozzar-7), so each
+card is a type, with the name, points and time in play for every course. Type 0 (Unknown) is never spawned. Numbers are the words stored
+in each mission file; what they are called is a reading of the recovered game code, not original documentation.</p>
+<h2>How a ship takes damage</h2>
+<ul class="note">
+<li><b>No hit points.</b> The game keeps a status word per ship instead. A landed shot on a ship whose bit 0 is clear only sets random
+status bits (a value 0-7; weapons offline is bit 1, engines offline is bit 2). Once bit 0 is set, the next landed shot destroys it.
+That is at least 2 landed shots, on average about 3 (bit 0 comes up on half of the first-stage draws).</li>
+<li><b>A special weapon type per ship.</b> Every ship gets a random weapon type from 1 to 4 when it spawns, and the scan list shows it in
+its "Sug" column. For shots of that type the code multiplies the weapons officer's hit value by 4, and a shot lands when a 0-255 roll is at
+or below the value, so the "Sug" weapon is the one to use (a value of 50 becomes 200 of 256). The original PC game has this compare reversed,
+which made the "Sug" weapon the worst choice; the C64 version and this rebuild use it the right way round. It is per ship, not per class. The four types are Missiles, Blasters, Cannons, Thermos in that order.</li>
+<li><b>Weapons and engines.</b> A ship with bit 1 set can no longer fire; a ship with bit 2 set stops changing its movement.</li>
+<li><b>Points.</b> Each kill adds the class points for the course; the final score uses (points &times; kills + 5) / 10 per class. Only types 1 to 7 count:
+the score loop stops before types 8 and 9, so their points value in the mission file is never used.</li>
+</ul>
+<h2>Ship types</h2>
+<div class="grid"><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-1.png" alt="Ship type 1"></div>
+  <h2>Ship type 1</h2>
+  <dl><dt>Behaviour</dt><dd>Attacks at random <span class="dist">Half of its decision ticks</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Zeltoad</td><td>13</td><td>8</td><td>8</td></tr><tr><td>Kozzar-7</td><td>Xantog</td><td>10</td><td>8</td><td>16</td></tr><tr><td>Zipo-Aga</td><td>Crogon</td><td>10</td><td>8</td><td>37</td></tr><tr><td>Splyteux</td><td>Chilank</td><td>12</td><td>8</td><td>84</td></tr><tr><td>Markus-3</td><td>Crogon</td><td>17</td><td>8</td><td>28</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-2.png" alt="Ship type 2"></div>
+  <h2>Ship type 2</h2>
+  <dl><dt>Behaviour</dt><dd>Attacks at random <span class="dist">Half of its decision ticks</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Frisina</td><td>6</td><td>9</td><td>5</td></tr><tr><td>Kozzar-7</td><td>Zeltoad</td><td>13</td><td>9</td><td>22</td></tr><tr><td>Zipo-Aga</td><td>Zeltoad</td><td>13</td><td>9</td><td>42</td></tr><tr><td>Splyteux</td><td>Trantot</td><td>16</td><td>10</td><td>80</td></tr><tr><td>Markus-3</td><td>Zeltoad</td><td>20</td><td>9</td><td>33</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-3.png" alt="Ship type 3"></div>
+  <h2>Ship type 3</h2>
+  <dl><dt>Behaviour</dt><dd>Attacks at random <span class="dist">Half of its decision ticks</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Kiffbok</td><td>14</td><td>7</td><td>8</td></tr><tr><td>Kozzar-7</td><td>Kiffbok</td><td>14</td><td>7</td><td>18</td></tr><tr><td>Zipo-Aga</td><td>Waskul</td><td>15</td><td>7</td><td>39</td></tr><tr><td>Splyteux</td><td>Waskul</td><td>15</td><td>7</td><td>70</td></tr><tr><td>Markus-3</td><td>Waskul</td><td>15</td><td>7</td><td>28</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-4.png" alt="Ship type 4"></div>
+  <h2>Ship type 4</h2>
+  <dl><dt>Behaviour</dt><dd>Attacks at random <span class="dist">Half of its decision ticks</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Narvik</td><td>17</td><td>10</td><td>1</td></tr><tr><td>Kozzar-7</td><td>Narvik</td><td>17</td><td>10</td><td>13</td></tr><tr><td>Zipo-Aga</td><td>Narvik</td><td>17</td><td>10</td><td>29</td></tr><tr><td>Splyteux</td><td>Narvik</td><td>17</td><td>10</td><td>32</td></tr><tr><td>Markus-3</td><td>Narvik</td><td>18</td><td>10</td><td>20</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-5.png" alt="Ship type 5"></div>
+  <h2>Ship type 5</h2>
+  <dl><dt>Behaviour</dt><dd>Attacks at random <span class="dist">Half of its decision ticks</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Skront</td><td>18</td><td>12</td><td>8</td></tr><tr><td>Kozzar-7</td><td>Skront</td><td>18</td><td>12</td><td>30</td></tr><tr><td>Zipo-Aga</td><td>Skront</td><td>18</td><td>12</td><td>51</td></tr><tr><td>Splyteux</td><td>Wosk</td><td>19</td><td>12</td><td>132</td></tr><tr><td>Markus-3</td><td>Skront</td><td>22</td><td>12</td><td>29</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-6.png" alt="Ship type 6"></div>
+  <h2>Ship type 6</h2>
+  <dl><dt>Behaviour</dt><dd>Always attacks <span class="dist">Every decision tick</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Flarkin</td><td>20</td><td>12</td><td>3</td></tr><tr><td>Kozzar-7</td><td>Flarkin</td><td>20</td><td>12</td><td>23</td></tr><tr><td>Zipo-Aga</td><td>Flarkan</td><td>20</td><td>12</td><td>32</td></tr><tr><td>Splyteux</td><td>Flarkan</td><td>20</td><td>12</td><td>106</td></tr><tr><td>Markus-3</td><td>Flarkan</td><td>37</td><td>12</td><td>28</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-7.png" alt="Ship type 7"></div>
+  <h2>Ship type 7</h2>
+  <dl><dt>Behaviour</dt><dd>Always attacks <span class="dist">Every decision tick</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Snograt</td><td>25</td><td>15</td><td>3</td></tr><tr><td>Kozzar-7</td><td>Lepsor</td><td>30</td><td>15</td><td>7</td></tr><tr><td>Zipo-Aga</td><td>Snograt</td><td>25</td><td>15</td><td>12</td></tr><tr><td>Splyteux</td><td>Muurdan</td><td>35</td><td>15</td><td>46</td></tr><tr><td>Markus-3</td><td>Snograt</td><td>31</td><td>15</td><td>7</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-8.png" alt="Ship type 8"></div>
+  <h2>Ship type 8</h2>
+  <dl><dt>Behaviour</dt><dd>Passive <span class="dist">No attack roll of its own</span></dd></dl>
+  
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Scout</td><td>10 (not scored)</td><td>3</td><td>2</td></tr><tr><td>Kozzar-7</td><td>Scout</td><td>10 (not scored)</td><td>3</td><td>9</td></tr><tr><td>Zipo-Aga</td><td>Shuttle</td><td>10 (not scored)</td><td>3</td><td>13</td></tr><tr><td>Splyteux</td><td>Shuttle</td><td>10 (not scored)</td><td>2</td><td>48</td></tr><tr><td>Markus-3</td><td>Shuttle</td><td>10 (not scored)</td><td>3</td><td>2</td></tr></table>
+</article><article class="card enemy">
+  <div class="shipimg"><img src="img/ships/ship-9.png" alt="Ship type 9"></div>
+  <h2>Ship type 9</h2>
+  <dl><dt>Behaviour</dt><dd>Passive <span class="dist">No attack roll of its own</span></dd></dl>
+  <p class="none">Uses the same sprites as type 8.</p>
+  <table class="data"><tr><th>Course</th><th>Class</th><th>Points</th><th>In play</th><th>Placed</th></tr><tr><td>Renlozen</td><td>Shuttle</td><td>10 (not scored)</td><td>4</td><td>4</td></tr><tr><td>Kozzar-7</td><td>Prato</td><td>10 (not scored)</td><td>4</td><td>8</td></tr><tr><td>Zipo-Aga</td><td>Ryblil</td><td>10 (not scored)</td><td>4</td><td>13</td></tr><tr><td>Splyteux</td><td>Sooly</td><td>10 (not scored)</td><td>3</td><td>39</td></tr><tr><td>Markus-3</td><td>Ryblil</td><td>10 (not scored)</td><td>4</td><td>2</td></tr></table>
+</article></div>
+<h2>Enemy fire by course</h2>
+<p class="note">Per course, not per ship: the chance an incoming shot lands, the damage it does to a shield, the Cargo % a cargo hit costs,
+and the chance a shot gets through a shield (two figures, depending on the shield state). Larger numbers are worse for you.
+The landing chance is for a ship that is not evading; Evade first gives the navigation officer's dodge roll, and a dodged shot misses.</p>
+<table class="data"><tr><th>Course</th><th>Shot lands (of 256)</th><th>Shield damage (4 values)</th><th>Cargo loss (4 values)</th><th>Shield bleed-through (of 256)</th></tr><tr><td>Renlozen</td><td>40</td><td>5 / 3 / 10 / 8</td><td>1 / 2 / 1 / 1</td><td>25 / 30</td></tr><tr><td>Kozzar-7</td><td>40</td><td>12 / 10 / 11 / 14</td><td>1 / 2 / 3 / 4</td><td>40 / 60</td></tr><tr><td>Zipo-Aga</td><td>72</td><td>15 / 10 / 13 / 17</td><td>3 / 2 / 4 / 1</td><td>50 / 75</td></tr><tr><td>Splyteux</td><td>128</td><td>18 / 12 / 16 / 21</td><td>1 / 4 / 3 / 2</td><td>100 / 125</td></tr><tr><td>Markus-3</td><td>32</td><td>5 / 6 / 7 / 8</td><td>5 / 4 / 8 / 7</td><td>50 / 75</td></tr></table>
+<p class="note">Enemy shots land far more often on the later courses (Splyteux 128 of 256 against 40 on Renlozen and Kozzar-7). "In play" is how many lane positions a ship stays alive for before it leaves. "Placed" is how many times the class appears in that course's layout.</p></main>
+<footer>Unofficial fan project. Data read from the original game files by the PSI-5 rebuild project; not affiliated with or endorsed by the rights holders.</footer>
+</body></html>

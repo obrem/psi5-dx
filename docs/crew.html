@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crew - PSI-5 Trading Company</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>PSI-5 TRADING COMPANY</strong><nav><a href="index.html">Game</a><a href="crew.html" class=here>Crew</a><a href="enemies.html">Enemies</a><a href="ship.html">Ship</a><a href="dashboard.html">Dashboard</a><a href="maps.html">Maps</a></nav></header>
+<main><h1>Crew</h1><p class="note">All 30 selectable officers: six candidates for each of the five departments, one chosen per department. Each card has two kinds of data. <b>Game values</b> are the numbers the game reads from the officer file (hit values, scan times, dodge chance, repair speed and so on); the gold chips mark where an officer has the best value of the six candidates. <b>Skills</b> and the abilities are a reading of the personnel text, kept from before; the text has no effect in the code. Times are in internal game service passes, not calibrated to seconds.</p><div class="filters"><button data-d="All">All</button><button data-d="Weapons">Weapons</button><button data-d="Scanning">Scanning</button><button data-d="Navigation">Navigation</button><button data-d="Engineering">Engineering</button><button data-d="Repair">Repair</button></div><div class="grid"><article class="card" data-dept="Weapons">
+  <img src="img/crew/boris.png" alt="Boris Tarkov">
+  <h2>Boris Tarkov</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>01 &middot; WEA-1 &middot; CREW\BORIS.BIN</dd>
+    <dt>Age</dt><dd>47</dd>
+    <dt>Origin</dt><dd>Jargonian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert on</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Most shots per auto-fire order</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>35 / 40</td><td>5 / 4</td></tr><tr><td>Blasters</td><td>13 / 13</td><td>11 / 11</td></tr><tr><td>Cannons</td><td>40 / 50</td><td>4 / 2</td></tr><tr><td>Thermos</td><td>35 / 40</td><td>5 / 4</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>25</td></tr><tr><td>Starts when ships in play exceed</td><td>9</td></tr><tr><td>Starts when queued targets exceed</td><td>5</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>40 / 60</td></tr><tr><td>Shots per auto-fire order</td><td>8</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Expert on GX75 Cannon"><td>Cannon</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Good with Sonic Missiles"><td>Missile</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr title="Good with M26 Battle Thermos"><td>Thermo</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr title="Lousy with blasters"><td>Blaster</td><td><span class="bar"><i></i><i></i><i></i><i></i><i></i></span></td><td>0/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Fast reactions</b> Responds to sudden events faster than most. Speed of response only.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Expert on GX75 Cannon. Good with Sonic Missiles &amp; M26 Battle Thermos. Studied history &amp; strategic tactical training at School of War. Jagon Wars, 3 yrs. Earth Defense Sqd., 9 yrs. No family. Fearless. aggressive &amp; precise. Quick reactions. Has a passion for combat. Suspicious of others. Is a loner and a poor communicator. Lousy with blasters.</p>
+</article><article class="card" data-dept="Weapons">
+  <img src="img/crew/q6d.png" alt="Q6-D">
+  <h2>Q6-D</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>02 &middot; WEA-2 &middot; CREW\Q6D.BIN</dd>
+    <dt>Age</dt><dd>12</dd>
+    <dt>Origin</dt><dd>Vaccdroid</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Superior</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Best blasters hit value</span><span class="good">Quickest blasters firing delay</span><span class="good">Auto-fire starts soonest</span><span class="good">Overloads last (most ships tolerated)</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>23 / 20</td><td>8 / 9</td></tr><tr><td>Blasters</td><td>40 / 40</td><td>4 / 4</td></tr><tr><td>Cannons</td><td>23 / 20</td><td>8 / 9</td></tr><tr><td>Thermos</td><td>23 / 20</td><td>8 / 9</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>30</td></tr><tr><td>Starts when ships in play exceed</td><td>10</td></tr><tr><td>Starts when queued targets exceed</td><td>6</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>15 / 15</td></tr><tr><td>Shots per auto-fire order</td><td>4</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Superior rating on Interstellar 32 Blaster"><td>Blaster</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Superior rating on Interstellar 32 Blaster. Has seen combat in regional war. Specialist in strategic thought &amp; logic. Lexidata Strategic Academy. Limited. Only informal flight experience. Quick thinking. Cool in most situations. Communicates clearly. Inexperienced. Uses programmed responses &amp; required protocol in communications.</p>
+</article><article class="card" data-dept="Weapons">
+  <img src="img/crew/yeela.png" alt="Yeela">
+  <h2>Yeela</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>03 &middot; WEA-3 &middot; CREW\YEELA.BIN</dd>
+    <dt>Age</dt><dd>270</dd>
+    <dt>Origin</dt><dd>Glork</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Top rated</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Best missiles hit value</span><span class="good">Best thermos hit value</span><span class="good">Quickest missiles firing delay</span><span class="good">Quickest thermos firing delay</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>50 / 26</td><td>2 / 7</td></tr><tr><td>Blasters</td><td>35 / 20</td><td>5 / 9</td></tr><tr><td>Cannons</td><td>26 / 16</td><td>7 / 10</td></tr><tr><td>Thermos</td><td>50 / 35</td><td>2 / 7</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>60</td></tr><tr><td>Starts when ships in play exceed</td><td>5</td></tr><tr><td>Starts when queued targets exceed</td><td>3</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>60 / 120</td></tr><tr><td>Shots per auto-fire order</td><td>2</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Top rated on Sonic Missiles"><td>Missile</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Top rated on M26 Battle Thermos"><td>Thermo</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Is good with blasters"><td>Blaster</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Top rated on Sonic Missiles &amp; M26 Battle Thermos. Is good with blasters. No formal education. Defender of Glork during local wars, 110 yrs. Reliable, loyal &amp; friendly. Good natural judgement. Has telepathic ability. Can&#x27;t handle stress Sometimes too emotional. Not very self-motivated. No other information.</p>
+</article><article class="card" data-dept="Weapons">
+  <img src="img/crew/alzott.png" alt="Al (Bull&#x27;s Eye) Zott">
+  <h2>Al (Bull&#x27;s Eye) Zott</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>04 &middot; WEA-4 &middot; CREW\ALZOTT.BIN</dd>
+    <dt>Age</dt><dd>32</dd>
+    <dt>Origin</dt><dd>Olerio</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert on</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Best blasters hit value</span><span class="good">Best cannons hit value</span><span class="good">Quickest blasters firing delay</span><span class="good">Quickest cannons firing delay</span><span class="good">Overloads last (most ships tolerated)</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>20 / 20</td><td>9 / 9</td></tr><tr><td>Blasters</td><td>40 / 40</td><td>4 / 4</td></tr><tr><td>Cannons</td><td>50 / 40</td><td>2 / 3</td></tr><tr><td>Thermos</td><td>40 / 40</td><td>4 / 4</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>30</td></tr><tr><td>Starts when ships in play exceed</td><td>10</td></tr><tr><td>Starts when queued targets exceed</td><td>6</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>25 / 25</td></tr><tr><td>Shots per auto-fire order</td><td>3</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Expert on Interstellar 32 Blaster"><td>Blaster</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Expert on M26 Battle Thermos"><td>Thermo</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Wizard on GX75 Cannon"><td>Cannon</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Poor with missiles"><td>Missile</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert on Interstellar 32 Blaster &amp; M26 Battle Thermos. Wizard on GX75 Cannon. Studied advanced gunnery systems at the Intergalatic Space Academy. Federal attack cruiser, 10 yrs. Professional &amp; strong leader. Tactical &amp; technical expert. Single. Cool under pressure. Poor with missiles. Hot tempered! Independent &amp; a loner. Tends to be rebellious.</p>
+</article><article class="card" data-dept="Weapons">
+  <img src="img/crew/skulard.png" alt="Skulard Prablyk">
+  <h2>Skulard Prablyk</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>05 &middot; WEA-5 &middot; CREW\SKULARD.BIN</dd>
+    <dt>Age</dt><dd>40</dd>
+    <dt>Origin</dt><dd>Balnarvian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Adept</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Best missiles hit value</span><span class="good">Best cannons hit value</span><span class="good">Quickest missiles firing delay</span><span class="good">Quickest cannons firing delay</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>50 / 26</td><td>2 / 7</td></tr><tr><td>Blasters</td><td>26 / 16</td><td>7 / 10</td></tr><tr><td>Cannons</td><td>50 / 26</td><td>2 / 7</td></tr><tr><td>Thermos</td><td>26 / 16</td><td>7 / 10</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>60</td></tr><tr><td>Starts when ships in play exceed</td><td>5</td></tr><tr><td>Starts when queued targets exceed</td><td>3</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>30 / 30</td></tr><tr><td>Shots per auto-fire order</td><td>4</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Adept on Traplonic Detonator"><td>Detonator</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr><tr title="Wizard on Sonic Missiles"><td>Missile</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Wizard on GX75 Cannon"><td>Cannon</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Wide temperature tolerance</b> Copes with a very wide range of body temperatures. Physical hardiness only.</div><div class="trait"><b>Fast reactions</b> Responds to sudden events faster than most. Speed of response only.</div><div class="trait"><b>Multilingual</b> Speaks or understands several alien languages.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Adept on Traplonic Detonator. Wizard on Sonic Missiles &amp; GX75 Cannon. Philosophy, Logic &amp; Strategic History at Balnarv Weapons Institute. Battle cruisers, 17 yrs. Quick &amp; precise. Has a wide range of body temperature tolerance. Fluent in Zabian languages. Sometimes gets philisophical regarding decisions and actions of others.Poor stress reaction</p>
+</article><article class="card" data-dept="Weapons">
+  <img src="img/crew/grolo.png" alt="Grolo">
+  <h2>Grolo</h2>
+  <div class="dept">Weapons department</div>
+  <dl>
+    <dt>ID</dt><dd>06 &middot; WEA-6 &middot; CREW\GROLO.BIN</dd>
+    <dt>Age</dt><dd>17</dd>
+    <dt>Origin</dt><dd>Scollian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Excellent</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Overloads last (most ships tolerated)</span></div><table class="facts"><tr><th>Weapon</th><th>Hit value (normal / overloaded)</th><th>Firing delay (normal / overloaded)</th></tr><tr><td>Missiles</td><td>40 / 35</td><td>4 / 5</td></tr><tr><td>Blasters</td><td>26 / 23</td><td>7 / 8</td></tr><tr><td>Cannons</td><td>26 / 23</td><td>7 / 8</td></tr><tr><td>Thermos</td><td>20 / 13</td><td>9 / 11</td></tr></table><table class="facts"><tr><th>Overload</th><th>Value</th></tr><tr><td>Lasts</td><td>30</td></tr><tr><td>Starts when ships in play exceed</td><td>10</td></tr><tr><td>Starts when queued targets exceed</td><td>6</td></tr><tr><td>Auto-fire delay (normal / overloaded)</td><td>60 / 120</td></tr><tr><td>Shots per auto-fire order</td><td>6</td></tr></table><p class="none">Hit value: a shot that reaches its target lands when a 0-255 roll is at or below the value, so higher is better (about (value + 1) in 256 per check). The original PC game has this compare reversed; the C64 version and this rebuild use it the right way round.</p><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Excellent Sonic Missile operator"><td>Missile</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr><tr title="Ok on interstellar 32 Blasters"><td>Blaster</td><td><span class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td>2/5</td></tr><tr title="Ok on GX75 Cannon"><td>Cannon</td><td><span class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td>2/5</td></tr><tr title="Poor with thermo weapons"><td>Thermo</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Large appetite</b> A personal quirk from the file. No effect known.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Excellent Sonic Missile operator. Ok on interstellar 32 Blasters &amp; GX75 Cannon. Studied advanced gunnery systems &amp; weapons technology, 5 yrs. Scollos map team, sighting assistant, 2 yrs. Even tempered, friendly &amp; helpful. A sharp thinker. Known as a very good shot. Has a very large appetite. Poor with thermo weapons. Not very well self-motivated.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/jaru.png" alt="Jaru Lagon">
+  <h2>Jaru Lagon</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>07 &middot; SCA-1 &middot; CREW\JARU.BIN</dd>
+    <dt>Age</dt><dd>127</dd>
+    <dt>Origin</dt><dd>Palagonon</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert rating</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>7 / 12</td></tr><tr><td>Identify its class</td><td>16 / 20</td></tr><tr><td>Read its damage status</td><td>22 / 26</td></tr><tr><td>Reveal its special weapon type</td><td>36 / 44</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>38</td></tr><tr><td>Starts when ships in play reach</td><td>8</td></tr><tr><td>Starts when listed targets reach</td><td>4</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>22 / 30</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Expert rating on 434-CM Tracking Lock Sys"><td>Tracking lock</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Only fair on info scanners"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td>2/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert rating on 434-CM Tracking Lock Sys. Only fair on info scanners. Attended Palagonon Flight Institute. Graduated fifth in her class. Arkon scouting mission chief, 6 yrs. Efficient, precise &amp; self- motivated. Independent aggressive nature. Communicates poorly with males and vaccdroids. Doesn&#x27;t take commands well. Can&#x27;t handle stress well.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/phyzo.png" alt="Phyzo Thynx">
+  <h2>Phyzo Thynx</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>08 &middot; SCA-2 &middot; CREW\PHYZO.BIN</dd>
+    <dt>Age</dt><dd>25</dd>
+    <dt>Origin</dt><dd>Dragoolas</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Vast experience</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>14 / 14</td></tr><tr><td>Identify its class</td><td>12 / 12</td></tr><tr><td>Read its damage status</td><td>18 / 18</td></tr><tr><td>Reveal its special weapon type</td><td>28 / 28</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>22</td></tr><tr><td>Starts when ships in play reach</td><td>12</td></tr><tr><td>Starts when listed targets reach</td><td>7</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>30 / 30</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Very good with XTN Mid-Range Info Scan system"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr><tr title="Weak performer with most tracking lock systems"><td>Tracking lock</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Vast experience with XTN Mid-Range Info Scan system. Very good with it Studied astronomy &amp; mathematical theory at Federation Space Academy. Jr. Scan Manager for 3 yrs. on Jagon Cruiser. Strong telepathic senses. Responds to commands well. Reacts well under pressure. Poor verbal communicator. Weak performer with most tracking lock systems.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/blustan.png" alt="Blustan">
+  <h2>Blustan</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>09 &middot; SCA-3 &middot; CREW\BLUSTAN.BIN</dd>
+    <dt>Age</dt><dd>112</dd>
+    <dt>Origin</dt><dd>Reptilius</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Superior</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Quickest class identification</span><span class="good">Quickest status reading</span><span class="good">Quickest special-weapon reading</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>10 / 14</td></tr><tr><td>Identify its class</td><td>6 / 16</td></tr><tr><td>Read its damage status</td><td>12 / 22</td></tr><tr><td>Reveal its special weapon type</td><td>16 / 36</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>38</td></tr><tr><td>Starts when ships in play reach</td><td>8</td></tr><tr><td>Starts when listed targets reach</td><td>4</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>60 / 60</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Superior on XTN Mid-Range Info Scanner"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Multilingual</b> Speaks or understands several alien languages.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Superior on XTN Mid-Range Info Scanner. Good with all Flarvok Radar Scopes. Studied logic and intergalactic philosophy at the Zykronkan Institute. Pargonic explorers and Jaarng Mapping Team. Communicates well. Has a logically structured mind &amp; speaks 4 languages. Finishes jobs efficiently. Can&#x27;t handle stress Gossips &amp; is inquisitive. Has never exhibited any self-motivation.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/nargo.png" alt="Nargo Kloya">
+  <h2>Nargo Kloya</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>10 &middot; SCA-4 &middot; CREW\NARGO.BIN</dd>
+    <dt>Age</dt><dd>16</dd>
+    <dt>Origin</dt><dd>Lighton</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Displays good</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>8 / 8</td></tr><tr><td>Identify its class</td><td>16 / 16</td></tr><tr><td>Read its damage status</td><td>22 / 22</td></tr><tr><td>Reveal its special weapon type</td><td>36 / 36</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>22</td></tr><tr><td>Starts when ships in play reach</td><td>12</td></tr><tr><td>Starts when listed targets reach</td><td>7</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>30 / 30</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="good ability with 434 Tracking Lock System"><td>Tracking lock</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr title="OK with XTN Info Scanner"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td>2/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Displays good ability with 434 Tracking Lock System. OK with XTN Info Scanner Studied 7 yrs. at Transjovian Institute as a Communication Translator. 2 yrs. service on the Gorlin Exploratory Team. Good communicator. Responds well under stress. Friendly, but shy. Very strong telepathic skills. Quiet, sometimes to an extreme! Moody &amp; socially introvered during long missions.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/churglk.png" alt="Churglik">
+  <h2>Churglik</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>11 &middot; SCA-5 &middot; CREW\CHURGLK.BIN</dd>
+    <dt>Age</dt><dd>340</dd>
+    <dt>Origin</dt><dd>Flipogian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Good with most</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Auto-scan starts soonest</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>8 / 12</td></tr><tr><td>Identify its class</td><td>12 / 18</td></tr><tr><td>Read its damage status</td><td>18 / 24</td></tr><tr><td>Reveal its special weapon type</td><td>28 / 40</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>38</td></tr><tr><td>Starts when ships in play reach</td><td>8</td></tr><tr><td>Starts when listed targets reach</td><td>4</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>18 / 30</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Good with most info scanners"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr title="rated good on 434 Tracking Lock System"><td>Tracking lock</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>High endurance</b> Keeps working for longer under physical strain.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Good with most info scanners. Also rated good on 434 Tracking Lock System. No formal courses. Self taught in sub-visual detection &amp; identification. Contracted short- term on Xeon Scouting Team Loyal &amp; dependable Good self-motivation. Excellent endurance levels. Communicates well. Gets nervous &amp; flusters easily. Doesn&#x27;t work quickly under pressure situations.</p>
+</article><article class="card" data-dept="Scanning">
+  <img src="img/crew/mike.png" alt="Mike of Morgon">
+  <h2>Mike of Morgon</h2>
+  <div class="dept">Scanning department</div>
+  <dl>
+    <dt>ID</dt><dd>12 &middot; SCA-6 &middot; CREW\MIKE.BIN</dd>
+    <dt>Age</dt><dd>24</dd>
+    <dt>Origin</dt><dd>Hirolian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Is tops</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Quickest lock-on</span><span class="good">Tolerates the most ships before overload</span></div><table class="facts"><tr><th>Scan stage</th><th>Scan passes (normal / overloaded)</th></tr><tr><td>Lock on a ship (needs the tracking lock)</td><td>3 / 3</td></tr><tr><td>Identify its class</td><td>18 / 16</td></tr><tr><td>Read its damage status</td><td>24 / 22</td></tr><tr><td>Reveal its special weapon type</td><td>40 / 36</td></tr></table><table class="facts"><tr><th>Overload and auto-scan</th><th>Value</th></tr><tr><td>Overload lasts</td><td>10</td></tr><tr><td>Starts when ships in play reach</td><td>15</td></tr><tr><td>Starts when listed targets reach</td><td>8</td></tr><tr><td>Auto-scan delay (normal / overloaded)</td><td>30 / 30</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Is tops on a 434-CM Tracking Lock Sys"><td>Tracking lock</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Poor with the new info scanners"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Troubleshooter</b> Good at finding and fixing faults.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Is tops on a 434-CM Tracking Lock Sys. Intergalactic troubleshooting expert. Bringum Younger University on Spaceball Scholarship. Based on Earth at King Hi Terrestrials Team Loves danger. Independent &amp; friendly. Upper command material. Strong &amp; gets his way. Can be distracted easily. Is a family man who tends to overcommit. Poor with the new info scanners.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/klg.png" alt="KLG-7A">
+  <h2>KLG-7A</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>13 &middot; NAV-1 &middot; CREW\KLG.BIN</dd>
+    <dt>Age</dt><dd>6</dd>
+    <dt>Origin</dt><dd>Vaccdroid</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Excellent</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Longest life-support limit</span><span class="good">Quickest course reassessment</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>20 of 256 (8 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>30 / 30</td></tr><tr><td>Normal life-support limit</td><td>250</td></tr><tr><td>Course look-ahead (positions)</td><td>5</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>1 / 3</td></tr><tr><td>Danger-warning threshold</td><td>10</td></tr><tr><td>Overload lasts</td><td>5</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td><td>3</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Excellent risk analyst"><td>Risk analysis</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr><tr title="Poor at evasive maneuvers"><td>Evasive manoeuvres</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Rugged</b> Physically tough and hard to wear down.</div><div class="trait"><b>Acute eyesight</b> Sharp, precise vision.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Excellent risk analyst with XTN Mid-Range Info Scanner. Expert interpreter. Intelligence bank programmed for 4 yrs. at M.U.T. Institute, Earth. 2 Yrs. on Scollian exploration mapping crew. Acute eyesight &amp; very precise in his actions. Extremely rugged individual. Has a strong liking for joking around. Poor at evasive maneuvers.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/tegra.png" alt="Tegra Kloya">
+  <h2>Tegra Kloya</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>14 &middot; NAV-2 &middot; CREW\TEGRA.BIN</dd>
+    <dt>Age</dt><dd>26</dd>
+    <dt>Origin</dt><dd>Lighton</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Rated expert</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Fastest evasive speeds</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>58 of 256 (23 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>18 / 18</td></tr><tr><td>Normal life-support limit</td><td>140</td></tr><tr><td>Course look-ahead (positions)</td><td>3</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>2 / 2</td></tr><tr><td>Danger-warning threshold</td><td>7</td></tr><tr><td>Overload lasts</td><td>4</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="OK with XTN Info Scanner System"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></td><td>2/5</td></tr><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Rated expert in evasive maneuvers"><td>Evasive manoeuvres</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div><div class="trait"><b>Strong life force</b> Vitality and staying power in danger.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Rated expert in evasive maneuvers. OK with XTN Info Scanner System. Transjovian Institute as acoordinate and navigation interpreter. Earth moon mapping &amp; exploration crew, 1 yr. Strong life force. Quick and cool in stress situations. Has very strong telepathic receptor skills. Inexperienced. Has a temper if challenged. Tends to play with her telepathic abilities.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/nik.png" alt="Nik Relpo">
+  <h2>Nik Relpo</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>15 &middot; NAV-3 &middot; CREW\NIK.BIN</dd>
+    <dt>Age</dt><dd>30</dd>
+    <dt>Origin</dt><dd>Zembolian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Certified expert</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Best dodge chance</span><span class="good">Quickest lane change</span><span class="good">Quickest course reassessment</span><span class="good">Fastest evasive speeds</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>75 of 256 (29 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>10 / 10</td></tr><tr><td>Normal life-support limit</td><td>80</td></tr><tr><td>Course look-ahead (positions)</td><td>3</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>1 / 5</td></tr><tr><td>Danger-warning threshold</td><td>6</td></tr><tr><td>Overload lasts</td><td>5</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>5</td><td>6</td><td>7</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>4</td><td>5</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Certified expert at evasive maneuvers"><td>Evasive manoeuvres</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Fast reactions</b> Responds to sudden events faster than most. Speed of response only.</div><div class="trait"><b>Frail</b> Physically weak. A drawback, not a bonus.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Certified expert at evasive maneuvers. Extremely fast reaction times. Completed 6 month Alfa-Rad Detector course. Other info. Unknown. No information in Federation data base. Good listener &amp; communicator. Seems to be reliable &amp; loyal to current mission. Doesn&#x27;t socialize well with others. Doesn&#x27;t have many friends. Frail.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/bronx.png" alt="Bronxaag">
+  <h2>Bronxaag</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>16 &middot; NAV-4 &middot; CREW\BRONX.BIN</dd>
+    <dt>Age</dt><dd>72</dd>
+    <dt>Origin</dt><dd>Voraxian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Best</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Widest course look-ahead</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>50 of 256 (20 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>30 / 30</td></tr><tr><td>Normal life-support limit</td><td>60</td></tr><tr><td>Course look-ahead (positions)</td><td>6</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>2 / 5</td></tr><tr><td>Danger-warning threshold</td><td>9</td></tr><tr><td>Overload lasts</td><td>7</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>1</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td><td>5</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Best quadrant risk analyzer in the business"><td>Risk analysis</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Good evasive navigator"><td>Evasive manoeuvres</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Multilingual</b> Speaks or understands several alien languages.</div><div class="trait"><b>Frail</b> Physically weak. A drawback, not a bonus.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Best quadrant risk analyzer in the business. Good evasive navigator. No formal education. Only field experience. 5 yrs. Scollian Space Exploration-Nav. Dept. Understands many different alien languages. Friendly and loyal. A quick thinker. Has a long history of strange behaviors and nervousness. Extremely frail individual.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/aymu.png" alt="Mr. Aymu Skump">
+  <h2>Mr. Aymu Skump</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>17 &middot; NAV-5 &middot; CREW\AYMU.BIN</dd>
+    <dt>Age</dt><dd>not given</dd>
+    <dt>Origin</dt><dd>30 -Jamico</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Good risk</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>40 of 256 (16 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>38 / 38</td></tr><tr><td>Normal life-support limit</td><td>160</td></tr><tr><td>Course look-ahead (positions)</td><td>4</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>5 / 5</td></tr><tr><td>Danger-warning threshold</td><td>8</td></tr><tr><td>Overload lasts</td><td>5</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>1</td><td>1</td><td>2</td><td>2</td><td>2</td><td>3</td><td>3</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Good risk evaluation ability"><td>Risk analysis</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Rugged</b> Physically tough and hard to wear down.</div>
+  <h3>Personnel file</h3>
+  <p class="file">30 -Jamico Good risk evaluation ability. Has knowlege of all current quadrant equip. Field experience &amp; 2 yrs. course study at the Transjovian Institute. Chief navigational officer for VAX-5 missions. Cool attitude. Very professional. Rugged. Communicates well with crew members and upper command. Slow response time Sometimes too occupied with policy and politics when he should be responsive.</p>
+</article><article class="card" data-dept="Navigation">
+  <img src="img/crew/yenx.png" alt="Yenx">
+  <h2>Yenx</h2>
+  <div class="dept">Navigation department</div>
+  <dl>
+    <dt>ID</dt><dd>18 &middot; NAV-6 &middot; CREW\YENX.BIN</dd>
+    <dt>Age</dt><dd>210</dd>
+    <dt>Origin</dt><dd>Jagon</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Dodge chance while evading</td><td>50 of 256 (20 %)</td></tr><tr><td>Lane change effort (left / right)</td><td>22 / 22</td></tr><tr><td>Normal life-support limit</td><td>160</td></tr><tr><td>Course look-ahead (positions)</td><td>3</td></tr><tr><td>Reassessment interval (normal / overloaded)</td><td>3 / 3</td></tr><tr><td>Danger-warning threshold</td><td>9</td></tr><tr><td>Overload lasts</td><td>4</td></tr></table><table class="facts"><tr><th>Speed setting</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th></tr><tr><td>Evasive advance, normal</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td><td>5</td></tr><tr><td>Evasive advance, overloaded</td><td>0</td><td>1</td><td>2</td><td>2</td><td>3</td><td>3</td><td>4</td><td>4</td><td>5</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Expert Radar Vopation &amp; Vector Analyzer operator"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr class="group"><th colspan="3">Navigation</th></tr><tr title="Good at evasive maneuvers"><td>Evasive manoeuvres</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Resilient</b> Recovers quickly from hard knocks and bad conditions.</div><div class="trait"><b>Fast reactions</b> Responds to sudden events faster than most. Speed of response only.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Expert Radar Vopation &amp; Vector Analyzer operator. Good at evasive maneuvers. M.U.T. Academy, 7 yrs. Specialist as Vopation Radar Analyzer. Exploration teams, Federal Alliances, 3 yrs. Very quick with both natural judgment and body reactions to stressful situations. Very resilient. Sometimes a dreamer and can easily be distracted.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/craven.png" alt="Craven Micheals">
+  <h2>Craven Micheals</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>19 &middot; ENG-1 &middot; CREW\CRAVEN.BIN</dd>
+    <dt>Age</dt><dd>33</dd>
+    <dt>Origin</dt><dd>Lollian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>120</td></tr><tr><td>Overload lasts</td><td>60</td></tr><tr><td>Overload when queued requests exceed</td><td>30</td></tr><tr><td>Overload when excess demand exceeds</td><td>30</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>8 / 22</td></tr><tr><td>Port shield</td><td>8 / 22</td></tr><tr><td>Star shield</td><td>8 / 22</td></tr><tr><td>Aft shield</td><td>8 / 22</td></tr><tr><td>Missiles</td><td>18 / 14</td></tr><tr><td>Blasters</td><td>18 / 14</td></tr><tr><td>Cannons</td><td>18 / 14</td></tr><tr><td>Thermos</td><td>18 / 14</td></tr><tr><td>Engine 1</td><td>15 / 17</td></tr><tr><td>Engine 2</td><td>15 / 17</td></tr><tr><td>Inf scanner</td><td>18 / 22</td></tr><tr><td>Emerg batt</td><td>18 / 22</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Weapons</th></tr><tr title="Expert on all weapons systems"><td>Blaster</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Expert on all weapons systems"><td>Missile</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Expert on all weapons systems"><td>Cannon</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Expert on all weapons systems"><td>Thermo</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Very good troubleshooting skills"><td>Repair &amp; maintenance</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Troubleshooter</b> Good at finding and fixing faults.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Expert on all weapons systems. Desurpelator programmer and debugger. Field experience &amp; 4 yrs. Sovian Engineering School, Jagon Territory. Chief engineer during Gorlin explorations. Easy going, loyal. Very good troubleshooting skills. Communicates very well with crew &amp; command. Tends to be passive by nature and clumsy in stressful situations.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/wilfo.png" alt="Wilfo">
+  <h2>Wilfo</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>20 &middot; ENG-2 &middot; CREW\WILFO.BIN</dd>
+    <dt>Age</dt><dd>400</dd>
+    <dt>Origin</dt><dd>Bodian</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Qualified</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>60</td></tr><tr><td>Overload lasts</td><td>24</td></tr><tr><td>Overload when queued requests exceed</td><td>60</td></tr><tr><td>Overload when excess demand exceeds</td><td>60</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>14 / 16</td></tr><tr><td>Port shield</td><td>14 / 16</td></tr><tr><td>Star shield</td><td>14 / 16</td></tr><tr><td>Aft shield</td><td>14 / 16</td></tr><tr><td>Missiles</td><td>18 / 18</td></tr><tr><td>Blasters</td><td>18 / 18</td></tr><tr><td>Cannons</td><td>18 / 18</td></tr><tr><td>Thermos</td><td>18 / 18</td></tr><tr><td>Engine 1</td><td>15 / 15</td></tr><tr><td>Engine 2</td><td>15 / 15</td></tr><tr><td>Inf scanner</td><td>18 / 18</td></tr><tr><td>Emerg batt</td><td>18 / 18</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Qualified shield system engineer"><td>Shields &amp; defence</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div><div class="trait"><b>Frail</b> Physically weak. A drawback, not a bonus.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Qualified shield system engineer. Programming and device modification courses. Jovin Institute, studied mathematical theory applied engineering, 4 yrs. New graduate. Has no field experience. Good under stress. Very friendly, but keeps to himslf generally. Loyal. Has telepathic skills. Excitable and has a temper when challenged. Rather frail physical specimen.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/tony.png" alt="Anthony Frisina">
+  <h2>Anthony Frisina</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>21 &middot; ENG-3 &middot; CREW\TONY.BIN</dd>
+    <dt>Age</dt><dd>26</dd>
+    <dt>Origin</dt><dd>Graphox</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Quickest power switching</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>120</td></tr><tr><td>Overload lasts</td><td>60</td></tr><tr><td>Overload when queued requests exceed</td><td>30</td></tr><tr><td>Overload when excess demand exceeds</td><td>30</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>12 / 20</td></tr><tr><td>Port shield</td><td>12 / 20</td></tr><tr><td>Star shield</td><td>12 / 20</td></tr><tr><td>Aft shield</td><td>12 / 20</td></tr><tr><td>Missiles</td><td>12 / 20</td></tr><tr><td>Blasters</td><td>12 / 20</td></tr><tr><td>Cannons</td><td>12 / 20</td></tr><tr><td>Thermos</td><td>12 / 20</td></tr><tr><td>Engine 1</td><td>12 / 16</td></tr><tr><td>Engine 2</td><td>12 / 16</td></tr><tr><td>Inf scanner</td><td>12 / 20</td></tr><tr><td>Emerg batt</td><td>12 / 20</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="very good programming abilities"><td>Devices &amp; programming</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr><tr title="Expert technical knowledge of all systems"><td>Repair &amp; maintenance</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert technical knowledge of all systems &amp; very good programming ablities. University of Arcon, applied engineering and theory. Top in class. Engineering chief at Earth base for 5 yrs. Extremely quick. Effective communicator and engineering analyst. Very loyal and friendly. Tends to be worrisome in stressful situations.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/fligrnk.png" alt="Fligronk Plgzur">
+  <h2>Fligronk Plgzur</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>22 &middot; ENG-4 &middot; CREW\FLIGRNK.BIN</dd>
+    <dt>Age</dt><dd>350</dd>
+    <dt>Origin</dt><dd>Cirio</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Qualified</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>180</td></tr><tr><td>Overload lasts</td><td>30</td></tr><tr><td>Overload when queued requests exceed</td><td>50</td></tr><tr><td>Overload when excess demand exceeds</td><td>50</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>18 / 20</td></tr><tr><td>Port shield</td><td>18 / 20</td></tr><tr><td>Star shield</td><td>18 / 20</td></tr><tr><td>Aft shield</td><td>18 / 20</td></tr><tr><td>Missiles</td><td>18 / 20</td></tr><tr><td>Blasters</td><td>18 / 20</td></tr><tr><td>Cannons</td><td>18 / 20</td></tr><tr><td>Thermos</td><td>18 / 20</td></tr><tr><td>Engine 1</td><td>13 / 15</td></tr><tr><td>Engine 2</td><td>13 / 15</td></tr><tr><td>Inf scanner</td><td>18 / 20</td></tr><tr><td>Emerg batt</td><td>18 / 20</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Qualified Thermogaggon Propulsion Sys. engineer"><td>Propulsion</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr title="Expert device modifier"><td>Devices &amp; programming</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Resilient</b> Recovers quickly from hard knocks and bad conditions.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Qualified Thermogaggon Propulsion Sys. engineer Expert device modifier. 1 yr. Engineering Correspondence School, Tech. Institute of Rapion. 2 yrs. field work with Rapion mapping team. Very resilient. Loyal and very serious about his job. Keeps to himself generally. Excitable nature and has a violent temper when threatened or challenged.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/sheema.png" alt="Sheema Sampu">
+  <h2>Sheema Sampu</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>23 &middot; ENG-5 &middot; CREW\SHEEMA.BIN</dd>
+    <dt>Age</dt><dd>22</dd>
+    <dt>Origin</dt><dd>Titan</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span> Good, logical</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>150</td></tr><tr><td>Overload lasts</td><td>60</td></tr><tr><td>Overload when queued requests exceed</td><td>30</td></tr><tr><td>Overload when excess demand exceeds</td><td>30</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>14 / 18</td></tr><tr><td>Port shield</td><td>14 / 18</td></tr><tr><td>Star shield</td><td>14 / 18</td></tr><tr><td>Aft shield</td><td>14 / 18</td></tr><tr><td>Missiles</td><td>18 / 22</td></tr><tr><td>Blasters</td><td>18 / 22</td></tr><tr><td>Cannons</td><td>18 / 22</td></tr><tr><td>Thermos</td><td>18 / 22</td></tr><tr><td>Engine 1</td><td>13 / 15</td></tr><tr><td>Engine 2</td><td>13 / 15</td></tr><tr><td>Inf scanner</td><td>14 / 18</td></tr><tr><td>Emerg batt</td><td>14 / 18</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Strong performer on all defensive systems"><td>Shields &amp; defence</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Telepathic</b> Senses other minds without speaking. The file says &quot;telepathic ability/senses/receptor skills&quot; but not what it does on a mission.</div><div class="trait"><b>Rugged</b> Physically tough and hard to wear down.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Good, logical thinking mind. Strong performer on all defensive systems. Graduate of Space History and Applied Device Design Institute. Many exploratory missions with Earth teams. Above average ruggedness. Very good with vaccdroid communication. Has some telepathic skills. Can be overly deliberate with her duties. Doesn&#x27;t like risky or stressful situations.</p>
+</article><article class="card" data-dept="Engineering">
+  <img src="img/crew/vx4.png" alt="VX-4 (Vaccdroid)">
+  <h2>VX-4 (Vaccdroid)</h2>
+  <div class="dept">Engineering department</div>
+  <dl>
+    <dt>ID</dt><dd>24 &middot; ENG-6 &middot; CREW\VX4.BIN</dd>
+    <dt>Age</dt><dd>not given</dd>
+    <dt>Origin</dt><dd>Newly active</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span> Newly active</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Tolerates the most queued power requests</span><span class="good">Tolerates the most excess power demand</span><span class="good">Longest emergency life-support limit</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Emergency life-support limit</td><td>250</td></tr><tr><td>Overload lasts</td><td>12</td></tr><tr><td>Overload when queued requests exceed</td><td>100</td></tr><tr><td>Overload when excess demand exceeds</td><td>100</td></tr></table><table class="facts"><tr><th>Device</th><th>Switching delay (normal / overloaded)</th></tr><tr><td>Fore shield</td><td>20 / 20</td></tr><tr><td>Port shield</td><td>20 / 20</td></tr><tr><td>Star shield</td><td>20 / 20</td></tr><tr><td>Aft shield</td><td>20 / 20</td></tr><tr><td>Missiles</td><td>20 / 20</td></tr><tr><td>Blasters</td><td>20 / 20</td></tr><tr><td>Cannons</td><td>20 / 20</td></tr><tr><td>Thermos</td><td>20 / 20</td></tr><tr><td>Engine 1</td><td>16 / 16</td></tr><tr><td>Engine 2</td><td>16 / 16</td></tr><tr><td>Inf scanner</td><td>20 / 20</td></tr><tr><td>Emerg batt</td><td>20 / 20</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <p class="none">No rated skills in the file (newly active, no field experience).</p>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Rugged</b> Physically tough and hard to wear down.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Newly active All new systems training and memory translator banks. Latest sensory detector. All knowledge banks programmed at the Systems Control Institute. No field experience. This model generally shows extreme ruggedness and top stress handling ability. Although individual units vary, this model generally performs slower than most.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/anxy.png" alt="Anxy">
+  <h2>Anxy</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>25 &middot; REP-1 &middot; CREW\ANXY.BIN</dd>
+    <dt>Age</dt><dd>43</dd>
+    <dt>Origin</dt><dd>Toklar</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert, experienced</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>120 ticks, with 2 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>32 / 36 / 40 / 48 / 42</td></tr><tr><td>Overloaded at</td><td>4 jobs, for 40 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>15 / 25</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>5 / 8</td></tr><tr><td>Weapons</td><td>11 / 17</td></tr><tr><td>Engines</td><td>20 / 26</td></tr><tr><td>Scanner</td><td>10 / 14</td></tr><tr><td>Track lock</td><td>5 / 8</td></tr><tr><td>Reactors</td><td>5 / 8</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Expert in shield ... maintenance"><td>Shields &amp; defence</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Expert in reactor maintenance"><td>Reactors &amp; power</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert, experienced instructor in shield and reactor maintenance. Vectoroum Technical School 4 yrs. specialty courses. 20 yrs. service with Jovian attack bases. Very friendly, reliable and likable. Loyal to upper command as well as peers. Doesn&#x27;t like to be interrupted or hurried while working. Also doesn&#x27;t like high risk missions.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/t3.png" alt="T3XR9 Model-4">
+  <h2>T3XR9 Model-4</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>26 &middot; REP-2 &middot; CREW\T3.BIN</dd>
+    <dt>Age</dt><dd>7</dd>
+    <dt>Origin</dt><dd>Vaccdroid</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Designed for high speed repair</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Lowest repair work per hit</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>140 ticks, with 2 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>32 / 36 / 40 / 48 / 44</td></tr><tr><td>Overloaded at</td><td>6 jobs, for 30 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>15 / 20</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>7 / 10</td></tr><tr><td>Weapons</td><td>8 / 11</td></tr><tr><td>Engines</td><td>17 / 20</td></tr><tr><td>Scanner</td><td>7 / 10</td></tr><tr><td>Track lock</td><td>7 / 10</td></tr><tr><td>Reactors</td><td>7 / 10</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Designed for high speed repair"><td>Repair &amp; maintenance</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Designed for high speed repair and communications. Has extensive logic data. Intensive data module was installed at the Vectoroum Tech.School. Several cross galaxy trading missions. This vaccdroid is extremely reliable &amp; loyal. Very friendly. Hard working and precise. Sometimes can overwork himself because of his extreme loyalty. Is not self-motivating.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/vofgank.png" alt="Volfgank  (Hank)">
+  <h2>Volfgank  (Hank)</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>27 &middot; REP-3 &middot; CREW\VOFGANK.BIN</dd>
+    <dt>Age</dt><dd>37</dd>
+    <dt>Origin</dt><dd>Tyrolean</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span> Specializes</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>80 ticks, with 4 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>34 / 38 / 48 / 50 / 52</td></tr><tr><td>Overloaded at</td><td>4 jobs, for 40 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>13 / 15</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>5 / 8</td></tr><tr><td>Weapons</td><td>11 / 17</td></tr><tr><td>Engines</td><td>20 / 26</td></tr><tr><td>Scanner</td><td>10 / 14</td></tr><tr><td>Track lock</td><td>10 / 14</td></tr><tr><td>Reactors</td><td>10 / 14</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Specializes in ... defensive shield repair"><td>Shields &amp; defence</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i></span></td><td>4/5</td></tr></table>
+  <h3>Abilities</h3>
+  <div class="trait"><b>Initiates repairs</b> The file says he starts repairs on his own. This is the closest text to &quot;automatic repair&quot;, but no automatic repair by any officer was found in the recovered code.</div>
+  <h3>Personnel file</h3>
+  <p class="file">Specializes in complex Robodroid analysis and defensive shield repair. Specialist training at the Tancred School of Technology. 7 yrs. Earth defense maintenance crew. Initiates repairs. Precise, reliable worker. Vast knowledge of alien radar flight devices. Loner type. Keeps to himself. Also is not a good communicator. Doesn&#x27;t like high risk assignments.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/ryblo.png" alt="Ryblo Flarn">
+  <h2>Ryblo Flarn</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>28 &middot; REP-4 &middot; CREW\RYBLO.BIN</dd>
+    <dt>Age</dt><dd>29</dd>
+    <dt>Origin</dt><dd>Alpha</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert at</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="none">No best-in-role values.</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>120 ticks, with 2 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>32 / 36 / 40 / 48 / 44</td></tr><tr><td>Overloaded at</td><td>6 jobs, for 30 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>15 / 20</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>10 / 13</td></tr><tr><td>Weapons</td><td>11 / 14</td></tr><tr><td>Engines</td><td>20 / 23</td></tr><tr><td>Scanner</td><td>10 / 12</td></tr><tr><td>Track lock</td><td>10 / 12</td></tr><tr><td>Reactors</td><td>10 / 12</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Expert at programming and analysis of Frapiod Defense Pod"><td>Devices &amp; programming</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert at programming and analysis of Frapiod Defense Pod. No formal study. 10 yrs. of contract work around Jagon territory. Contract work only. Precise, reliable work. Works well with peers and is a very good source for contraband. Is sometimes lazy and has a temper. Also has a hard time communicating with upper command.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/bru.png" alt="Bru Marmo">
+  <h2>Bru Marmo</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>29 &middot; REP-5 &middot; CREW\BRU.BIN</dd>
+    <dt>Age</dt><dd>31</dd>
+    <dt>Origin</dt><dd>Leapion</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert on</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Starts repairs alone soonest</span><span class="good">Fastest crews (best speed)</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>20 ticks, with 4 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>40 / 50 / 54 / 64 / 68</td></tr><tr><td>Overloaded at</td><td>6 jobs, for 30 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>10 / 12</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>10 / 13</td></tr><tr><td>Weapons</td><td>11 / 14</td></tr><tr><td>Engines</td><td>20 / 23</td></tr><tr><td>Scanner</td><td>8 / 10</td></tr><tr><td>Track lock</td><td>7 / 9</td></tr><tr><td>Reactors</td><td>7 / 9</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Sensors</th></tr><tr title="Good with ... info scanning equipment"><td>Info scanner</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Expert on Droid Defusion units"><td>Devices &amp; programming</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Good with reactors"><td>Reactors &amp; power</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></span></td><td>3/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert on Droid Defusion units Good with reactors and info scanning equipment. Studied 10 yrs. at Techoroum Technical School. Mastered vector repulating. Operated repair facility on Delfan for 2 yrs. Very aggressive and honest nature. Works very hard and is a good leader and coordinator. Sometimes displays a &#x27;bossy&#x27; attitude towards peers. Has offended superior officers in past.</p>
+</article><article class="card" data-dept="Repair">
+  <img src="img/crew/swigltz.png" alt="Swiglitz">
+  <h2>Swiglitz</h2>
+  <div class="dept">Repair department</div>
+  <dl>
+    <dt>ID</dt><dd>30 &middot; REP-6 &middot; CREW\SWIGLTZ.BIN</dd>
+    <dt>Age</dt><dd>52</dd>
+    <dt>Origin</dt><dd>Altros</dd>
+    <dt>Overall</dt><dd><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span> Expert at</dd>
+  </dl>
+  <h3>Game values (read by the game code)</h3><div class="traits"><span class="good">Tolerates the longest repair queue</span></div><table class="facts"><tr><th>Value</th><th>Setting</th></tr><tr><td>Starts a job alone after</td><td>120 ticks, with 3 crews</td></tr><tr><td>Speed with 1 / 2 / 3 / 4 / 5 crews</td><td>32 / 36 / 40 / 48 / 44</td></tr><tr><td>Overloaded at</td><td>11 jobs, for 5 ticks</td></tr><tr><td>Droid recovery (normal / overloaded)</td><td>15 / 15</td></tr></table><table class="facts"><tr><th>Part</th><th>Work per hit (normal / overloaded)</th></tr><tr><td>Shields</td><td>10 / 10</td></tr><tr><td>Weapons</td><td>6 / 6</td></tr><tr><td>Engines</td><td>26 / 26</td></tr><tr><td>Scanner</td><td>10 / 10</td></tr><tr><td>Track lock</td><td>10 / 10</td></tr><tr><td>Reactors</td><td>10 / 10</td></tr></table><h3>Skills (reading of the personnel text)</h3>
+  <table class="skills"><tr class="group"><th colspan="3">Engineering</th></tr><tr title="Expert at repairing cannon, thermo missile and blaster systems"><td>Repair &amp; maintenance</td><td><span class="bar"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></td><td>5/5</td></tr><tr title="Weak on engine repairs"><td>Propulsion</td><td><span class="bar"><i class="on"></i><i></i><i></i><i></i><i></i></span></td><td>1/5</td></tr></table>
+  <h3>Abilities</h3>
+  <p class="none">No abilities named in the file.</p>
+  <h3>Personnel file</h3>
+  <p class="file">Expert at repairing cannon, thermo missile and blaster systems. Studied 2 yrs. at Techoroum Technical School, Vrotron device repair. 3 yrs. Earth base repair, 1 yr. as apprentice. Performs well in stressful situations. Can execute orders well. Loyal &amp; friendly. Has some old enemy- aquaintances who seem to track his whereabouts. Weak on engine repairs.</p>
+</article></div><script>document.querySelectorAll(".filters button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".filters button").forEach(x=>x.classList.toggle("on",x===b));document.querySelectorAll(".card").forEach(c=>c.style.display=(b.dataset.d=="All"||c.dataset.dept==b.dataset.d)?"":"none")});</script></main>
+<footer>Unofficial fan project. Data read from the original game files by the PSI-5 rebuild project; not affiliated with or endorsed by the rights holders.</footer>
+</body></html>

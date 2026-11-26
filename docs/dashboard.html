@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard - PSI-5 Trading Company</title><link rel="stylesheet" href="style.css"></head><body>
+<header><strong>PSI-5 TRADING COMPANY</strong><nav><a href="index.html">Game</a><a href="crew.html">Crew</a><a href="enemies.html">Enemies</a><a href="ship.html">Ship</a><a href="dashboard.html" class=here>Dashboard</a><a href="maps.html">Maps</a></nav></header>
+<main><h1>The dashboard</h1>
+<p class="note">The strip across the top of the screen is the ship's dashboard. Two windows (your view and the officer you are talking to), a row of instruments
+underneath, and the command bar below that. Everything that changes during a mission is drawn by the game from a handful of values, listed here.
+The numbers on the picture match the sections below. The base picture has no instruments drawn in, so the live ones appear as outlines.</p>
+<div class="dash"><img src="img/dash.png" alt="The ship dashboard"><span class="hot" style="left:1.88%;top:5.77%;width:41.25%;height:73.08%" title="Left window and camera label">1</span><span class="hot" style="left:56.25%;top:5.77%;width:41.88%;height:73.08%" title="Officer window and department label">2</span><span class="hot" style="left:4.38%;top:85.58%;width:11.25%;height:10.58%" title="Weapon lamps">3</span><span class="hot" style="left:21.88%;top:80.77%;width:7.50%;height:19.23%" title="Shield cross and shield battery marker">4</span><span class="hot" style="left:34.38%;top:84.62%;width:8.75%;height:16.35%" title="Demand and supply bars">5</span><span class="hot" style="left:41.88%;top:91.35%;width:11.25%;height:9.62%" title="Emergency battery">6</span><span class="hot" style="left:51.88%;top:80.77%;width:11.25%;height:19.23%" title="Direction display">7</span><span class="hot" style="left:66.88%;top:84.62%;width:13.75%;height:11.54%" title="Speed box">8</span><span class="hot" style="left:47.50%;top:84.62%;width:3.75%;height:7.69%" title="Scan marker">9</span></div>
+<h2>1. The left window and its camera label</h2>
+<p class="note">The left window is the view out of the ship: the star field, enemy ships and your own shots. The label under it reads FORE VIEW or AFT VIEW;
+it says which camera is active. A third, blank label is used by the departure panel ("Prepare for departure").
+How fast the picture animates follows the speed setting: the window updates every N passes, where N is 9 at speed 1 down to 2 at FULL (and 1 in orbit);
+at STOP the picture is not advanced.</p>
+<h2>2. The officer window and department label</h2>
+<p class="note">The right window shows the officer of the department you are talking to (weapons, scanning, navigation, engineering or repair); the label under
+it names the department. Before the first officer is selected it shows the Psi5 logo. When a message arrives the sender's portrait is shown automatically.</p>
+<h2>3. The four weapon lamps</h2>
+<p class="note">Four small lamps from left to right: missiles, blasters, cannons, thermos. Each one has four states, chosen from the weapon system on the ship:</p>
+<table class="data"><tr><th>State</th><th>Meaning</th></tr>
+<tr><td>Off</td><td>The weapon system is offline (broken) or has no power.</td></tr>
+<tr><td>Damaged</td><td>The system has taken one hit: it still works but is damaged.</td></tr>
+<tr><td>Ready</td><td>Working and powered.</td></tr>
+<tr><td>Firing</td><td>A shot of that weapon type was fired on this pass. This is what the lamp flashes when you shoot.</td></tr></table>
+<h2>4. Shields and the shield battery</h2>
+<p class="note">The four short bars around the box show the four shields: fore at the top, port on the left, starboard on the right, aft at the bottom.
+Each has three looks: <b>off</b> (destroyed, or working but without power), <b>damaged</b> and <b>working</b>. The small mark in the centre is the shield battery:</p>
+<ul class="note">
+<li><b>What a shield does.</b> An enemy shot comes in from one of four sides and meets that side's shield. If the shield is powered and not destroyed,
+the shot first takes energy off the shield battery (3 to 21 units, depending on the course). If the battery runs out the shot goes straight through. Otherwise it passes
+through with a course-dependent chance of about 10 to 50 % (higher when the shield is damaged). A shot that gets through hits a ship part.</li>
+<li><b>The shield battery</b> holds 0 to 100 and is shown as a percentage in the engineering status report. The centre mark has two looks: one while the battery is above 20,
+the other at 0, and it flashes between the two from 1 to 20. The battery recharges one point every few passes whenever the power left over covers its 120 units
+(the "Charge shield battery" entry in the power priority list, which you can rank).</li>
+<li><b>Power.</b> Each working shield draws 100 units, a damaged one 130 to 160. A shield that cannot get its power switches off and shows as off.</li></ul>
+<h2>5. Demand and supply bars</h2>
+<p class="note">The two rows of bars next to the letters D and S: the upper row is the <b>demand</b> (how much power your systems are asking for) and the lower row the
+<b>supply</b> (how much the ship can make). Each segment is 300 power units. Supply has six segments: a working reactor is worth two (600), a damaged one one,
+and the emergency battery adds two while it has charge. Demand shows up to eight segments (the total of every powered system divided by 300). When demand is
+longer than supply, systems are switched off in priority order, so look here first when something stops working.</p>
+<h2>6. The emergency battery</h2>
+<p class="note">The long indicator under the bars has three looks: <b>off</b> (the emergency battery power class is not switched on), <b>charged</b> (more than 20)
+and <b>low</b> (1 to 20: it flashes; steady when empty). The emergency battery is a backup that adds 600 supply units while it has charge. It recharges
+whenever the power left over covers its 170 units (also an entry in the priority list) and is used up while it is helping to cover demand. The charge is also
+shown as seconds in the engineering status report.</p>
+<h2>7. The direction display</h2>
+<p class="note">The eight-sided display shows the ship's attitude with nine shapes: shape 0 is level, shapes 1 and 2 show the ship tilting while it changes lane
+(to one side or the other), and shapes 3 to 8 are the wobbles of an evasive manoeuvre. Which wobble follows which is fixed per navigation officer. Each retro
+handles one direction of lane change: a damaged retro halves the speed of that change and an offline one blocks it. Evasive manoeuvres need both retros working.</p>
+<h2>8. The speed box</h2>
+<p class="note">Text in the large box: <b>STOP</b> (speed 0), <b>Spd=1</b> to <b>Spd=7</b>, <b>FULL</b> (speed 8), <b>ORBIT</b> on arrival and <b>DOCK</b> while the ship is being
+prepared for departure. The speed setting controls how fast the course advances, how fast the window animates and how much power the engines draw.</p>
+<h2>9. The scan marker</h2>
+<p class="note">A tiny mark next to the direction display lights when the scanner is ready: the information scanner has power and is working
+(or damaged and on an odd pass, so it flickers while damaged).</p>
+<h2>Not recovered</h2>
+<p class="note">The decorative gauges above the lower strip and the large box at the right end do not appear to be driven by any recovered routine. If you know what they are in
+play, tell me and I will add it.</p></main>
+<footer>Unofficial fan project. Data read from the original game files by the PSI-5 rebuild project; not affiliated with or endorsed by the rights holders.</footer>
+</body></html>
