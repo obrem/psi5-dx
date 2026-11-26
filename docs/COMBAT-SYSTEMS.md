@@ -75,7 +75,7 @@ How to read the tables:
 
 ## 4. Findings
 
-1. **Our build differs from the PC original in combat in these places**, all in IMPROVEMENTS.md:
+1. **Our build differs from the PC original in combat in these places**:
    - Six fixes of PC port bugs, mostly following the C64: the reversed hit roll, evasion helping the enemy,
      one shot slot tested, the depth check, the damage queue, and the double-kill guard.
    - The new wounding-hit thump.
@@ -83,8 +83,7 @@ How to read the tables:
    The fixes change the random-number sequence, so later random events differ from the original.
 2. **The enemy-hit screen flash was missing.** `mission_incoming_collision` recorded the flash request
    (`[6514h]`) and set `[3B02h]`=5 for the differential harness, but nothing changed the screen and nothing counted
-   `[3B02h]` down. This was not a deliberate change. Restored on 2026-11-20 (see IMPROVEMENTS.md and HANDOFF.md
-   for the verification state).
+   `[3B02h]` down. This was not a deliberate change. Restored on 2026-11-20.
 3. **The thump is very short on the PC speaker.** The code path works on paper (every first landed shot on a
    ship calls it). The speaker data, however, is 5 single-tick notes (8 ms each) at 33-131 Hz with a gap: about
    67 ms of faint clicks. An 8 ms note is shorter than one cycle of its own frequency. Next to the 0.6 s kill buzz
@@ -92,6 +91,7 @@ How to read the tables:
    An INT/speaker probe (`tools.verify_hit_probe`, 2026-11-20) shows it does start on a wound when the speaker is
    idle (6 of 6 per machine). Because it is non-preemptive, it is dropped while another sequence plays: the 19.6 s
    start theme, or the 0.6 s enemy-hit and kill sounds.
+   **Fixed on 2026-11-24:** the speaker notes are now 110-330 Hz over 100 ms, and the Tandy/PCjr version is louder (120 ms).
 4. **The C64 still differs from ours** in small ways. None of these look worth copying:
    - one random number reused for several checks;
    - a distance check one unit narrower;
