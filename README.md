@@ -1,5 +1,14 @@
 # PSI-5 Trading Company DX
 
+* Human intro *
+
+I've always had a facination for old DOS games, probably since i grew up with them. This game though is something I found out about just a couple of years ago. The only official avalible version is the PC version from Gog or steam, and its far inferior to the c64 version, both in graphics and sound, but also gameplay, with a lot of bugs indroduced when ported to PC. SO i wanted to make a refreshed version for the PC, inspired by the original. So this is that, apply the patch to your copy of PSI5 and it will create the enhanced version.
+
+* All graphics are colorised, redrawn or modified by hand.
+* Rest is done by Claude
+
+* Here comes some AI summary *
+
 An unofficial fan rebuild of **PSI-5 Trading Company**, the classic DOS space trading and combat game. You captain a cargo ship through pirate-infested space, pick one crew member for each of five departments (weapons, scanning, navigation, engineering, repair) and run the ship from their stations.
 
 DX is meant to be a **better** game than the original, not a museum copy. It is built from the original game files, so it still plays like PSI-5, and it adds:
