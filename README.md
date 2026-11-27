@@ -11,7 +11,7 @@ I've always had a facination for old DOS games, probably since i grew up with th
 
 An unofficial fan rebuild of **PSI-5 Trading Company**, the classic DOS space trading and combat game. You captain a cargo ship through pirate-infested space, pick one crew member for each of five departments (weapons, scanning, navigation, engineering, repair) and run the ship from their stations.
 
-DX is meant to be a **better** game than the original, not a museum copy. It is built from the original game files, so it still plays like PSI-5, and it adds:
+DX is meant to be an **improved** game than the original, not a museum copy. It is built from the original game files, so it still plays like PSI-5, and it adds:
 
 - **EGA graphics**, 16 colours, with redrawn colour art for the screens, flight window, instruments and crew portraits.
 - **PCjr / Tandy 1000 graphics**, also 16 colours, with the same art.
